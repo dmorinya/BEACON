@@ -216,7 +216,7 @@ If you use this code, please cite the paper (full reference to follow on publica
 
 ## Licence
 
-The code in this repository (`R/` and `Stan/`) is free software, released under the **GNU General Public License, version 3** (GPL-3.0). You can redistribute and modify it under the terms of that licence. It comes with **no warranty**. The full text is in [`LICENSE`](LICENSE).
+The code in this repository (`R/` and `Stan/`) is free software, released under the **GNU General Public License, version 3** (GPL-3.0). You can redistribute and modify it under the terms of that licence. It comes with **no warranty**.
 
 Copyright (C) 2026 David Moriña.
 
