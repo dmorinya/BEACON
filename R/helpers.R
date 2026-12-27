@@ -369,7 +369,7 @@ half_normal_density <- function(x, sd) {
   ifelse(x < 0, 0, 2 * stats::dnorm(x, 0, sd))
 }
 
-pc_by_season <- function(fit, stan_data, season_map, n_ppc = 400L,
+ppc_by_season <- function(fit, stan_data, season_map, n_ppc = 400L,
                           seed = 20260101) {
   yrep <- posterior::as_draws_matrix(fit$draws("y_rep"))
   set.seed(seed)
