@@ -1,0 +1,6 @@
+source("R/01_simulation_study.R")
+source("R/02_download_prepare_catalonia.R")
+source("R/03_fit_catalonia.R")
+source("R/03b_placebo_catalonia.R")
+source("R/03c_effect_profile.R")
+source("R/05_tables_figures.R")
